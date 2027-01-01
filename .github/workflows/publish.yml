@@ -1,0 +1,27 @@
+name: publish
+
+on:
+  push:
+    branches: [main]
+
+concurrency:
+  group: build
+
+jobs:
+  build:
+    runs-on: ubuntu-26.04
+
+    steps:
+      - run: sudo apt update && sudo apt install -y apt-utils
+
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - env:
+          APT_PRIV_KEY: ${{ secrets.APT_PRIV_KEY }}
+        run: |
+          make dl
+          make build
+
+        # TODO: GH PAGES step

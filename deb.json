@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://provisioned-debs.mediamtx.org/mediamtx1_1.23.0_amd64.deb",
+    "sha256": "7b2c60f42cd72ea8e62aa1c61ffd83c85eed0e83f5327d3108c3030cb3593b73"
+  },
+  {
+    "url": "https://provisioned-debs.mediamtx.org/mediamtx1_1.23.0_arm64.deb",
+    "sha256": "2372706f5a0ae889f37e174962352cbc514b5fdc96324ec5c1fd38744c5065f5"
+  },
+  {
+    "url": "https://provisioned-debs.mediamtx.org/mediamtx1_1.23.0_armhf.deb",
+    "sha256": "8b27b39db864cda936e46589efb8b34a2e26ffdd59a6d159db8f8b7367b5160c"
+  }
+]
