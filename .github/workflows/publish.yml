@@ -21,7 +21,6 @@ jobs:
       - env:
           APT_PRIV_KEY: ${{ secrets.APT_PRIV_KEY }}
         run: |
-          make dl
-          make build
+          make dl && make build
 
         # TODO: GH PAGES step
