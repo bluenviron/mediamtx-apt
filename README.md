@@ -2,7 +2,7 @@
 
 [![Publish](https://github.com/bluenviron/mediamtx-apt/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/bluenviron/mediamtx-apt/actions/workflows/publish.yml?query=branch%3Amain)
 
-MediaMTX APT Repository for Ubuntu/Debian. Based on GitHub pages and with a fully-visible [workflow](.github/workflows/publish.yml).
+MediaMTX APT Repository for Ubuntu/Debian. Based on GitHub pages and with a fully-visible workflow.
 
 ## Usage
 
